@@ -27,4 +27,5 @@ Sí. En el celular se juega parado: el pesista queda arriba y el botón redondo,
 El arranque lleva la barra del piso a arriba de la cabeza en un solo movimiento. El dos tiempos va en dos partes: primero a los hombros y después arriba de la cabeza. En la final hay tres intentos de cada uno. El total suma el mejor arranque y el mejor dos tiempos.
 
 - Jugar: https://liftinggame.pages.dev/
+- Juego de gimnasio online: https://liftinggame.pages.dev/juego-de-gimnasio-online/
 - Código: https://github.com/jvidelac1/tarima

@@ -10,12 +10,17 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="color-scheme" content="dark">
-<title>Lifting Game — juego de halterofilia a un botón, gratis en el navegador</title>
+<!--
+  Google Search Console: cuando exista la propiedad «prefijo de URL»
+  https://liftinggame.pages.dev/, pegar aquí el meta tag de verificación
+  que da Google (o subir el archivo HTML que ofrece). No inventar el código.
+-->
+<title>Lifting Game: juego de gym gratis en el navegador, sin descargar</title>
 <meta name="description" content="Juego de gym gratis en el navegador: levantas pesas con un botón, campeonato semanal y ranking. Sin descargar, en el celular o la computadora.">
 <link rel="canonical" href="https://liftinggame.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://liftinggame.pages.dev/">
-<meta property="og:title" content="Lifting Game — juego de halterofilia a un botón, gratis en el navegador">
+<meta property="og:title" content="Lifting Game: juego de gym gratis en el navegador, sin descargar">
 <meta property="og:description" content="Juego de gym gratis en el navegador: levantas pesas con un botón, campeonato semanal y ranking. Sin descargar, en el celular o la computadora.">
 <meta property="og:image" content="https://liftinggame.pages.dev/img/juego-barrita.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -23,7 +28,7 @@
 <meta property="og:image:height" content="678">
 <meta property="og:image:alt" content="Levantador en la tarima, agachado sobre la barra, con la barrita de un botón abajo.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lifting Game — juego de halterofilia a un botón, gratis en el navegador">
+<meta name="twitter:title" content="Lifting Game: juego de gym gratis en el navegador, sin descargar">
 <meta name="twitter:description" content="Juego de gym gratis en el navegador: levantas pesas con un botón, campeonato semanal y ranking. Sin descargar, en el celular o la computadora.">
 <meta name="twitter:image" content="https://liftinggame.pages.dev/img/juego-barrita.jpg">
 <meta name="twitter:image:alt" content="Levantador en la tarima, agachado sobre la barra, con la barrita de un botón abajo.">
@@ -102,6 +107,7 @@ main.ficha h1{font:700 1.8rem/1.15 var(--display,system-ui,sans-serif);margin:0 
 main.ficha h2{font:700 1.25rem/1.25 var(--display,system-ui,sans-serif);color:var(--teal,#35e6d6);margin:1.6rem 0 .5rem;letter-spacing:.03em}
 main.ficha h3{font:600 1.05rem/1.35 var(--body,system-ui,sans-serif);margin:1.15rem 0 .35rem}
 main.ficha p{margin:0 0 .85rem}
+main.ficha a{color:var(--teal,#35e6d6)}
 main.ficha ol{margin:.2rem 0 1rem;padding-left:1.35rem}
 main.ficha li{margin:0 0 .7rem}
 main.ficha li::marker{color:var(--teal,#35e6d6)}
@@ -109,7 +115,7 @@ html.con-js main.ficha{position:absolute;left:0;top:0;width:1px;height:1px;max-w
 </style>
 </head>
 <body>
-<h1 class="sr-only">Lifting Game</h1>
+<p class="sr-only">Lifting Game</p>
 <noscript><p style="padding:2em;font:16px/1.5 system-ui,sans-serif;color:#f2f4ff">Lifting Game necesita JavaScript activado. · Lifting Game needs JavaScript turned on.</p></noscript>
 <div id="app">
 <div id="escena">
@@ -174,6 +180,7 @@ html.con-js main.ficha{position:absolute;left:0;top:0;width:1px;height:1px;max-w
     <h3>¿Qué es arranque y dos tiempos?</h3>
     <p>El arranque lleva la barra del piso a arriba de la cabeza en un solo movimiento. El dos tiempos va en dos partes: primero a los hombros y después arriba de la cabeza. En la final hay tres intentos de cada uno. El total suma el mejor arranque y el mejor dos tiempos.</p>
   </section>
+  <p><a href="/juego-de-gimnasio-online/">Juego de gimnasio online, gratis y sin descargar</a></p>
 </main>
 <div id="sin-carga" hidden role="alert"><p>We couldn't download the game. Check your connection. · No pudimos descargar el juego. Revisa tu conexión.</p><button type="button">Try again · Probar de nuevo</button></div>
 <div id="editor" hidden><label for="editor-campo"><span id="editor-t"></span></label><div class="fila"><input id="editor-campo" autocomplete="off"><button class="ir" id="editor-listo" type="button">Listo</button></div></div>
